@@ -1,6 +1,6 @@
 Setup :
 ----
-####[Browser Setup](#) 
+####[Browser Setup](https://github.com/lindell/JsBarcode/wiki/Browser-Setup) 
 ####[Node.js Setup](#) 
 
 
