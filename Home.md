@@ -7,11 +7,10 @@ Setup :
 Barcode :
 ----
 * [CODE128](CODE128)
-* EAN 13
-* EAN 8
-* UPC-A
-* CODE39
-* ITF
-* ITF-14
-* MSI
-* Pharmacode
+* [EAN](EAN)
+* [UPC-A](UPC)
+* [CODE39](CODE39)
+* [ITF](ITF)
+* [ITF-14](ITF-14)
+* [MSI](MSI)
+* [Pharmacode](pharmacode)
