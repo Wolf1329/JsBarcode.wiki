@@ -1,12 +1,12 @@
 Setup :
 ----
 ####[Browser Setup](Browser-Setup) 
-####[Node.js Setup](#) 
+####[Node.js Setup](Node-Setup) 
 
 
 Barcode :
 ----
-* [CODE128](#)
+* [CODE128](CODE128)
 * EAN 13
 * EAN 8
 * UPC-A
