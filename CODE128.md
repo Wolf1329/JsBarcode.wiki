@@ -27,3 +27,4 @@ JsBarcode("#barcode", "\n\t\r");
 JsBarcode("#barcode", "\x0A\x09\x0D");
 JsBarcode("#barcode", String.fromCharCode(10, 9, 13));
 ````
+For information about all ASCII character, see [ASCIItable.com](http://www.asciitable.com/).
