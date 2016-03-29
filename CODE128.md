@@ -1,3 +1,7 @@
+About CODE128
+----
+CODE128 is one of the more versatile barcodes. It has support for all 128 ASCII characters but does also encode numbers efficiently. It has three modes (A/B/C) but can switch between them at any time. CODE128 is the default barcode that JsBarcode will choose if nothing else is specified. 
+
 Supported modes
 ----
 ##### Auto (recommended)
