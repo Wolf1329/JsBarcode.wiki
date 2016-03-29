@@ -1,10 +1,10 @@
-Setup :
+Setup
 ----
 ####[Browser Setup](Browser-Setup) 
 ####[Node.js Setup](Node-Setup) 
 
 
-Barcode :
+Barcodes
 ----
 * [CODE128](CODE128)
 * [EAN](EAN)
