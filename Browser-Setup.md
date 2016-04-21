@@ -18,7 +18,11 @@ Step 3. Create a canvas or an image.
 ````
 or
 ````html
-<img id="barcode">
+<img id="barcode"/>
+````
+or
+````html
+<svg id="barcode"></svg>
 ````
 
 Step 4: Ready to generate.
