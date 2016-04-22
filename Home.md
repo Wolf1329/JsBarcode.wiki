@@ -7,8 +7,7 @@ Setup
 Barcodes
 ----
 * [CODE128](CODE128)
-* [EAN](EAN)
-* [UPC-A](UPC)
+* [EAN / UPC](EAN)
 * [CODE39](CODE39)
 * [ITF](ITF)
 * [ITF-14](ITF-14)
