@@ -29,6 +29,22 @@ JsBarcode("#barcode")
 
 ![EAN-13 + EAN-5](http://i.imgur.com/6GKSc9e.png)
 
+OCR-B font
+----
+When creating an EAN or UPC barcode it is standard to use the [OCR-B](https://en.wikipedia.org/wiki/OCR-B) font. Most variants of this font is not free. There are free versions but none that (we have found) that have the correct license to be able to include in the JsBarcode repository. 
+
+When using a custom font with JsBarcode you can specify the font with [@font-face](https://developer.mozilla.org/en/docs/Web/CSS/@font-face) and then do the JsBarcode call. Note that the font has to be loaded before the generation can be made correctly.
+
+````javascript
+JsBarcode("#barcode", "123456789012", {
+  format: "EAN13",
+  font: "OCRB",
+  fontSize: 18
+});
+````
+
+![Barcode with OCR-B font](http://i.imgur.com/g1SSofY.png)
+
 Check digits
 ----
 EAN (13), UPC and EAN-8 all have the last digit being a check digit to verify the content that is encoded. This digit is considered a part of the number and JsBarcode will verify it before generating the barcode.
