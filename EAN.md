@@ -14,6 +14,21 @@ JsBarcode("#barcode", "54495", {format: "EAN-5"});
 JsBarcode("#barcode", "53", {format: "EAN-2"});
 ````
 
+Addon EAN-5 / EAN-2
+----
+EAN-5 and EAN-2 is addon barcodes an is always used combined with EAN-13 or EAN-8.
+The advanced JsBarcode syntax can be used to add these addons to the barcodes.
+
+````javascript
+JsBarcode("#barcode")
+  .EAN13("1234567890128")
+  .blank(20)  // An blank creates a space between the barcodes
+  .EAN5("12345", {height: 85, textPosition: "top", fontSize: 16})
+  .render();
+````
+
+![EAN-13 + EAN-5](http://i.imgur.com/6GKSc9e.png)
+
 Check digits
 ----
 EAN (13), UPC and EAN-8 all have the last digit being a check digit to verify the content that is encoded. This digit is considered a part of the number and JsBarcode will verify it before generating the barcode.
