@@ -36,14 +36,15 @@ When creating an EAN or UPC barcode it is standard to use the [OCR-B](https://en
 When using a custom font with JsBarcode you can specify the font with [@font-face](https://developer.mozilla.org/en/docs/Web/CSS/@font-face) and then do the JsBarcode call. Note that the font has to be loaded before the generation can be made correctly.
 
 ````javascript
-JsBarcode("#barcode", "123456789012", {
+JsBarcode("#canvasBarcode", "123456789012", {
   format: "EAN13",
   font: "OCRB",
-  fontSize: 18
+  fontSize: 18,
+  textMargin: 0
 });
 ````
 
-![Barcode with OCR-B font](http://i.imgur.com/g1SSofY.png)
+![Barcode with OCR-B font](http://i.imgur.com/g0cWEQc.png)
 
 Check digits
 ----
