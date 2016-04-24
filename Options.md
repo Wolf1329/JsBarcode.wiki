@@ -37,3 +37,23 @@ JsBarcode("#barcode", "Smallest width", {
 ##### Result:
 
 ![Tall barcode](http://i.imgur.com/9ZGfSQb.png) ![Short barcode](http://i.imgur.com/pZKzWWu.png)
+
+
+
+Format (default: "auto")
+---
+Select which [barcode type](https://github.com/lindell/JsBarcode/wiki#barcodes) to use. Please check the wikipage of the different barcode types for more information.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "123456789012", {
+  format: "EAN13"
+});
+
+JsBarcode("#barcode", "123456789012", {
+  format: "CODE39"
+});
+````
+
+##### Result:
+![EAN13](http://i.imgur.com/XQ9taWU.png) ![CODE39](http://i.imgur.com/3dbwAnN.png)
