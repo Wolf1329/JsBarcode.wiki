@@ -169,3 +169,20 @@ JsBarcode("#barcode", "Bigger text", {
 
 ##### Result:
 ![Text margin](http://i.imgur.com/QAghLVa.png)
+
+
+
+
+Background (default: "#ffffff")
+---
+Set the background of the barcode. 
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Blue background", {
+  background: "#ccffff"
+});
+````
+
+##### Result:
+![Text margin](http://i.imgur.com/mpkuZ7r.png)
