@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Options](Options)
 * Setup
  * [Browser Setup](Browser-Setup)
  * [Node Setup](Node-Setup)
