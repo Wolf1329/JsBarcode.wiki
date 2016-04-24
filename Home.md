@@ -1,7 +1,7 @@
 Setup
 ----
-####[Browser Setup](Browser-Setup) 
-####[Node.js Setup](Node-Setup) 
+* [Browser Setup](Browser-Setup) 
+* [Node.js Setup](Node-Setup) 
 
 
 Barcodes
