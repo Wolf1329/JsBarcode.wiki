@@ -101,3 +101,20 @@ JsBarcode("#barcode", "Fantasy font", {
 
 ##### Result:
 ![Fantasy font](http://i.imgur.com/s8mpWMT.png)
+
+
+
+
+Text Align (default: "center")
+---
+Set the alignment of the text. Can be left / center / right.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Left text", {
+  textAlign: "left"
+});
+````
+
+##### Result:
+![Fantasy font](http://i.imgur.com/t4E1FtJ.png)
