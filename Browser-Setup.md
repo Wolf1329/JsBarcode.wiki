@@ -30,10 +30,10 @@ Step 4: Ready to generate.
 ####If you are using vanilla Javascript:
 ````javascript
 // By using querySelector
-JsBarcode("#barcode","Hi!");
+JsBarcode("#barcode", "Hi!");
 // or by passing an element variable
 var element = document.getElementById("barcode");
-JsBarcode(element,"Hi!");
+JsBarcode(element, "Hi!");
 ````
 
 ####If you are using jQuery:
