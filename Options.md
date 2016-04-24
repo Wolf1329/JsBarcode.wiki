@@ -117,7 +117,7 @@ JsBarcode("#barcode", "Left text", {
 ````
 
 ##### Result:
-![Fantasy font](http://i.imgur.com/t4E1FtJ.png)
+![Left text](http://i.imgur.com/t4E1FtJ.png)
 
 
 
@@ -134,4 +134,21 @@ JsBarcode("#barcode", "Top text", {
 ````
 
 ##### Result:
-![Fantasy font](http://i.imgur.com/AkcbbXV.png)
+![Top text](http://i.imgur.com/AkcbbXV.png)
+
+
+
+
+Text margin (default: 2)
+---
+Set the space between the barcode and the text.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Text margin", {
+  textMargin: 25
+});
+````
+
+##### Result:
+![Text margin](http://i.imgur.com/VsamEOy.png)
