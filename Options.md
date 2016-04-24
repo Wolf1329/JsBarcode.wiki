@@ -107,7 +107,7 @@ JsBarcode("#barcode", "Fantasy font", {
 
 Text Align (default: "center")
 ---
-Set the alignment of the text. Can be left / center / right.
+Set the horizontal alignment of the text. Can be left / center / right.
 
 ##### Examples:
 ````javascript
@@ -118,3 +118,20 @@ JsBarcode("#barcode", "Left text", {
 
 ##### Result:
 ![Fantasy font](http://i.imgur.com/t4E1FtJ.png)
+
+
+
+
+Text Position (default: "bottom")
+---
+Set the vertical position of the text. Can be bottom / top.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Top text", {
+  textPosition: "top"
+});
+````
+
+##### Result:
+![Fantasy font](http://i.imgur.com/AkcbbXV.png)
