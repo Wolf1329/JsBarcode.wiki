@@ -168,7 +168,7 @@ JsBarcode("#barcode", "Bigger text", {
 ````
 
 ##### Result:
-![Text margin](http://i.imgur.com/QAghLVa.png)
+![Bigger text](http://i.imgur.com/QAghLVa.png)
 
 
 
@@ -185,7 +185,7 @@ JsBarcode("#barcode", "Blue background", {
 ````
 
 ##### Result:
-![Text margin](http://i.imgur.com/mpkuZ7r.png)
+![Blue background](http://i.imgur.com/mpkuZ7r.png)
 
 
 
@@ -202,4 +202,28 @@ JsBarcode("#barcode", "Red lines", {
 ````
 
 ##### Result:
-![Text margin](http://i.imgur.com/fJtMC6p.png)
+![Red lines](http://i.imgur.com/fJtMC6p.png)
+
+
+
+
+Margins (default: 10)
+---
+Set the space margin around the barcode. If nothing else is set, all side will inherit the margins property but can be replaced if you want to set them separably. 
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Bigger margins", {
+  margin: 30,
+  background: "#dddddd"
+});
+
+JsBarcode("#barcode", "Left/Top margin", {
+  marginLeft: 30,
+  marginTop: 50,
+  background: "#dddddd"
+});
+````
+
+##### Result:
+![Bigger margins](http://i.imgur.com/ahToYOQ.png) ![Left/Top margin](http://i.imgur.com/aIYlKy8.png)
