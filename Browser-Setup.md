@@ -31,6 +31,7 @@ Step 4: Ready to generate.
 ````javascript
 // By using querySelector
 JsBarcode("#barcode", "Hi!");
+
 // or by passing an element variable
 var element = document.getElementById("barcode");
 JsBarcode(element, "Hi!");
