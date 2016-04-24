@@ -15,13 +15,9 @@ Step 3. Create a canvas or an image.
 ----
 ````html
 <canvas id="canvas"></canvas>
-````
-or
-````html
+<!-- or -->
 <img id="barcode"/>
-````
-or
-````html
+<!-- or -->
 <svg id="barcode"></svg>
 ````
 
