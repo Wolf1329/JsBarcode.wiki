@@ -186,3 +186,20 @@ JsBarcode("#barcode", "Blue background", {
 
 ##### Result:
 ![Text margin](http://i.imgur.com/mpkuZ7r.png)
+
+
+
+
+Line Color (default: "#000000")
+---
+Set the color of the bars and the text.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Red lines", {
+  lineColor: "#990000"
+});
+````
+
+##### Result:
+![Text margin](http://i.imgur.com/fJtMC6p.png)
