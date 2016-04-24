@@ -3,6 +3,9 @@ Setup
 * [Browser Setup](Browser-Setup) 
 * [Node.js Setup](Node-Setup) 
 
+Options
+----
+* [All options](Options)
 
 Barcodes
 ----
