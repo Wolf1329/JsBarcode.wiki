@@ -84,3 +84,20 @@ JsBarcode("#barcode", "Both options", {
 
 ##### Result:
 ![Bold text](http://i.imgur.com/JoVVLsV.png) ![Italic text](http://i.imgur.com/No2tfot.png) ![Both options](http://i.imgur.com/lVFKttQ.png)
+
+
+
+
+Font (default: "monospace")
+---
+Define the font used for the text in the generated barcode. This can be any default font or a font defined by a [@font-face](https://developer.mozilla.org/en/docs/Web/CSS/@font-face) rule.
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Fantasy font", {
+  font: "fantasy"
+});
+````
+
+##### Result:
+![Fantasy font](http://i.imgur.com/s8mpWMT.png)
