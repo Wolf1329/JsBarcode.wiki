@@ -22,7 +22,7 @@ JsBarcode("#barcode", "Wider barcode", {
 
 
 
-Height 
+Height
 ----
 **default: 100**
 
@@ -46,7 +46,7 @@ JsBarcode("#barcode", "Smallest width", {
 
 
 
-Format 
+Format
 ---
 **default: "auto" (CODE128)**
 
