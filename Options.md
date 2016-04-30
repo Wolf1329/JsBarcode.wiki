@@ -1,5 +1,7 @@
-Width (default: 2)
+Width
 ----
+**default: 2**
+
 The width option is the width of a single bar.
 
 ##### Examples:
@@ -20,8 +22,10 @@ JsBarcode("#barcode", "Wider barcode", {
 
 
 
-Height (default: 100)
+Height 
 ----
+**default: 100**
+
 The height of the barcode. 
 
 ##### Examples:
@@ -42,8 +46,10 @@ JsBarcode("#barcode", "Smallest width", {
 
 
 
-Format (default: "auto" (CODE128))
+Format 
 ---
+**default: "auto" (CODE128)**
+
 Select which [barcode type](https://github.com/lindell/JsBarcode/wiki#barcodes) to use. Please check the wikipage of the different barcode types for more information.
 
 ##### Examples:
@@ -63,8 +69,10 @@ JsBarcode("#barcode", "123456789012", {
 
 
 
-Font Options (default: "")
+Font Options
 ---
+**default: ""**
+
 With fontOptions you can add bold or italic text to the barcode. 
 
 ##### Examples:
@@ -88,8 +96,10 @@ JsBarcode("#barcode", "Both options", {
 
 
 
-Font (default: "monospace")
+Font
 ---
+**default: "monospace"**
+
 Define the font used for the text in the generated barcode. This can be any default font or a font defined by a [@font-face](https://developer.mozilla.org/en/docs/Web/CSS/@font-face) rule.
 
 ##### Examples:
@@ -105,8 +115,10 @@ JsBarcode("#barcode", "Fantasy font", {
 
 
 
-Text Align (default: "center")
+Text Align
 ---
+**default: "center"**
+
 Set the horizontal alignment of the text. Can be left / center / right.
 
 ##### Examples:
@@ -122,8 +134,10 @@ JsBarcode("#barcode", "Left text", {
 
 
 
-Text Position (default: "bottom")
+Text Position
 ---
+**default: "bottom"**
+
 Set the vertical position of the text. Can be bottom / top.
 
 ##### Examples:
@@ -139,8 +153,10 @@ JsBarcode("#barcode", "Top text", {
 
 
 
-Text Margin (default: 2)
+Text Margin
 ---
+**default: 2**
+
 Set the space between the barcode and the text.
 
 ##### Examples:
@@ -156,8 +172,10 @@ JsBarcode("#barcode", "Text margin", {
 
 
 
-Font Size (default: 20)
+Font Size
 ---
+**default: 20**
+
 Set the size of the text.
 
 ##### Examples:
@@ -173,8 +191,10 @@ JsBarcode("#barcode", "Bigger text", {
 
 
 
-Background (default: "#ffffff")
+Background
 ---
+**default: "#ffffff"**
+
 Set the background of the barcode. 
 
 ##### Examples:
@@ -190,8 +210,10 @@ JsBarcode("#barcode", "Blue background", {
 
 
 
-Line Color (default: "#000000")
+Line Color
 ---
+**default: "#000000"**
+
 Set the color of the bars and the text.
 
 ##### Examples:
@@ -207,8 +229,10 @@ JsBarcode("#barcode", "Red lines", {
 
 
 
-Margins (default: 10)
+Margins
 ---
+**default: 10**
+
 Set the space margin around the barcode. If nothing else is set, all side will inherit the margins property but can be replaced if you want to set them separably. 
 
 ##### Examples:
