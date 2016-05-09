@@ -11,3 +11,16 @@ JsBarcode("#barcode", "CODE39 Barcode", {
 ````
 
 ![CODE39 Barcode](http://i.imgur.com/gqvVBrp.png)
+
+Mod43 checksum
+----
+Code 39 is sometimes used with an optional modulo 43 check digit. Using it requires this feature to be enabled in the barcode reader.
+
+````javascript
+JsBarcode("#barcode", "ABCDEFG", {
+  format: "CODE39",
+  mod43: true
+});
+````
+
+![CODE39 Barcode](http://i.imgur.com/thX3q8B.png)
