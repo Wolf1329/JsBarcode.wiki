@@ -29,6 +29,18 @@ JsBarcode("#barcode")
 
 ![EAN-13 + EAN-5](http://i.imgur.com/6GKSc9e.png)
 
+`lastChar` options for EAN-13
+----
+EAN-13 is sometimes printed with with a character after the barcode, most common is the `>` character. This is supported in JsBarcode with the `lastChar` option.
+
+````javascript
+JsBarcode("#barcode", "1234567890128", {
+  format: "ean13",
+  lastChar: ">"
+});
+````
+![lastChar example](http://i.imgur.com/XgQEbmI.png)
+
 OCR-B font
 ----
 When creating an EAN or UPC barcode it is standard to use the [OCR-B](https://en.wikipedia.org/wiki/OCR-B) font. Most variants of this font is not free. There are free versions but none that (we have found) that have the correct license to be able to include in the JsBarcode repository. 
