@@ -10,3 +10,4 @@
  * [ITF-14](ITF-14)
  * [MSI](MSI)
  * [Pharmacode](pharmacode)
+ * [Codabar](codabar)
