@@ -91,6 +91,24 @@ JsBarcode("#barcode", "Smallest width", {
 
 
 
+Text
+---
+**default: undefined**
+
+Overide the text that is diplayed
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "Hello", {
+  text: "Hi!"
+});
+````
+
+##### Result:
+![Text example](http://i.imgur.com/2mHpHt9.png)
+
+
+
 Font Options
 ---
 **default: ""**
