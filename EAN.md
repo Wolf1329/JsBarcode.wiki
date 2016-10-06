@@ -29,6 +29,20 @@ JsBarcode("#barcode")
 
 ![EAN-13 + EAN-5](http://i.imgur.com/6GKSc9e.png)
 
+
+`flat` options for EAN-13 and UPC
+----
+EAN-13 and UPC barcodes is most often used with "guard bars". If you don't want these and instead a flat rendering you can specify the `flat` option and skip the guard bars.
+
+````javascript
+JsBarcode("#barcode", "1234567890128", {
+  format: "ean13",
+  flat: true
+});
+````
+![flat EAN-13](http://i.imgur.com/UGu1sbo.png)
+
+
 `lastChar` options for EAN-13
 ----
 EAN-13 is sometimes printed with with a character after the barcode, most common is the `>` character. This is supported in JsBarcode with the `lastChar` option.
