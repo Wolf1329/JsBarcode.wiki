@@ -1,7 +1,8 @@
 Step 1. Download the library.
 ----
 ##### Option 1: Download from the [releases page](https://github.com/lindell/JsBarcode/releases)
-##### Option 2: Download with bower (`bower install jsbarcode --save`)
+##### Option 2: Download with bower (`npm install jsbarcode --save`)
+##### Option 3: Download with bower (`bower install jsbarcode --save`)
 
 Step 2. Include the library.
 ----
