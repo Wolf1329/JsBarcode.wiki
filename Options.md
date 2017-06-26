@@ -19,6 +19,7 @@
 | [`marginBottom`](https://github.com/lindell/JsBarcode/wiki/Options#margins) | `undefined` | `Number` |
 | [`marginLeft`](https://github.com/lindell/JsBarcode/wiki/Options#margins) | `undefined` | `Number` |
 | [`marginRight`](https://github.com/lindell/JsBarcode/wiki/Options#margins) | `undefined` | `Number` |
+| [`flat`](https://github.com/lindell/JsBarcode/wiki/Options#flat) | `false` | `Boolean` |
 | [`valid`](https://github.com/lindell/JsBarcode/wiki/Options#valid) | `function(valid){}` | `Function` |
 
 Format
@@ -289,6 +290,28 @@ JsBarcode("#barcode", "Left/Top margin", {
   background: "#dddddd"
 });
 ````
-
 ##### Result:
 ![Bigger margins](http://i.imgur.com/ahToYOQ.png) ![Left/Top margin](http://i.imgur.com/aIYlKy8.png)
+
+Flat
+--
+**default: false** 
+
+
+Only for EAN8/EAN13 
+
+##### Examples:
+````javascript
+JsBarcode("#barcode", "29012343", {
+  format: "EAN8",
+  flat: false
+});
+
+JsBarcode("#barcode", "29012343", {
+  format: "EAN8",
+  flat: true
+});
+````
+
+##### Result:
+![Flat/Non-Flat](https://i.stack.imgur.com/aXLUv.jpg)
