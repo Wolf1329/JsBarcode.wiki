@@ -17,6 +17,16 @@ JsBarcode("#barcode", "Example1234", {format: "CODE128B"});
 JsBarcode("#barcode", "12345678", {format: "CODE128C"});
 ````
 
+`ean128` option for CODE128
+----
+Enable encoding CODE128 as GS1-128/EAN-128.
+````javascript
+JsBarcode("#barcode", "12345678", {
+  format: "CODE128C",
+  ean128: true
+});
+````
+
 Non printable characters
 ----
 CODE128 supports all 128 ASCII characters. You can input them in a few ways.
