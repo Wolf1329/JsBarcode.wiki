@@ -2,12 +2,12 @@ About EAN
 ----
 EAN comes in a variety of forms, most commonly used is EAN-13 (GTIN-13) that is used on world wide to marking the identity of products.
 
-JsBarcode supports the formats EAN (13), EAN-8 and UPC as well as the barcode addons EAN-5 and EAN-2.
+JsBarcode supports the formats EAN-13, EAN-8 and UPC as well as the barcode addons EAN-5 and EAN-2.
 
 Supported modes
 ----
 ````javascript
-JsBarcode("#barcode", "5901234123457", {format: "EAN"});
+JsBarcode("#barcode", "5901234123457", {format: "EAN13"});
 JsBarcode("#barcode", "123456789999", {format: "UPC"});
 JsBarcode("#barcode", "96385074", {format: "EAN8"});
 JsBarcode("#barcode", "54495", {format: "EAN5"});
@@ -30,9 +30,9 @@ JsBarcode("#barcode")
 ![EAN-13 + EAN-5](http://i.imgur.com/6GKSc9e.png)
 
 
-`flat` options for EAN-13 and UPC
+`flat` options for EAN-13, EAN-8 and UPC
 ----
-EAN-13 and UPC barcodes is most often used with "guard bars". If you don't want these and instead a flat rendering you can specify the `flat` option and skip the guard bars.
+EAN-13, EAN-8 and UPC barcodes is most often used with "guard bars". If you don't want these and instead a flat rendering you can specify the `flat` option and skip the guard bars.
 
 ````javascript
 JsBarcode("#barcode", "1234567890128", {
@@ -74,7 +74,7 @@ JsBarcode("#canvasBarcode", "123456789012", {
 
 Check digits
 ----
-EAN (13), UPC and EAN-8 all have the last digit being a check digit to verify the content that is encoded. This digit is considered a part of the number and JsBarcode will verify it before generating the barcode.
+EAN-13, UPC and EAN-8 all have the last digit being a check digit to verify the content that is encoded. This digit is considered a part of the number and JsBarcode will verify it before generating the barcode.
 
 If the last digit of these barcodes are not specified it will automatically be calculated and added.
 
