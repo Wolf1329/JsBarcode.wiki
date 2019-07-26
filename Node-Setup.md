@@ -12,10 +12,10 @@ npm install jsbarcode
 Step 3. Use it!
 ----
 ```` javascript
-var JsBarcode = require('jsbarcode');
-var Canvas = require("canvas");
+const JsBarcode = require('jsbarcode');
+const { Canvas } = require("canvas");
 
-var canvas = new Canvas();
+const canvas = new Canvas();
 JsBarcode(canvas, "Hello");
 
 // Do what you want with the canvas
